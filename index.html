@@ -85,6 +85,7 @@ h2{font-family:'Source Serif 4',serif;font-size:clamp(30px,3.2vw,42px);font-weig
 .nav-links{display:flex;gap:30px}
 .nav-links a{white-space:nowrap;font-size:14.5px;color:var(--text);text-decoration:none;font-weight:500}
 .nav-links a:hover{color:var(--green)}
+@media(min-width:1181px) and (max-width:1340px){.nav-links{gap:16px}.nav-links a{font-size:13.5px}}
 .nav .btn{padding:12px 22px}
 .hamburger{display:none;background:none;border:none;cursor:pointer;padding:8px;flex-direction:column;gap:5px}
 .hamburger span{display:block;width:22px;height:2px;background:var(--ink)}
@@ -191,6 +192,10 @@ h2{font-family:'Source Serif 4',serif;font-size:clamp(30px,3.2vw,42px);font-weig
 .oph-quote{margin-top:36px;padding:24px 26px;border-left:3px solid var(--gold);background:rgba(255,255,255,.04);font-family:'Source Serif 4',serif;font-size:19px;line-height:1.5;color:#fff}
 .oph-cred div{font-size:15px;color:rgba(245,240,232,.88);padding-left:26px;position:relative}
 .oph-cred div::before{content:'✓';position:absolute;left:0;color:var(--sage);font-weight:700}
+.ltc .oph-pt{background:#fff;border:1px solid #e6dfcf;border-left:3px solid var(--gold)}
+.ltc .oph-pt h3{color:var(--ink)}.ltc .oph-pt p{color:var(--mid)}
+.ltc .oph-cred div{color:var(--ink)}.ltc .oph-cred div::before{color:var(--green)}
+.ltc .oph-quote{background:#fff;border:1px solid #e6dfcf;border-left:3px solid var(--gold);color:var(--ink)}
 
 /* CONSULT BAND */
 .band{background:var(--green);color:#fff;padding:72px 56px}
@@ -363,6 +368,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
       <a href="advisory.html">Advisory</a>
       <a href="#how-we-work">How We Work</a>
       <a href="#ophthalmology">Ophthalmology &amp; Retina</a>
+      <a href="#long-term-care">Long-Term Care</a>
       <a href="#team">Our Team</a>
       <a href="our-name.html#story-top">Our Story</a>
     </div>
@@ -622,6 +628,32 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
   </div>
 </section>
 
+<!-- LONG-TERM CARE -->
+<section class="bg-cream ltc" id="long-term-care">
+  <div class="wrap oph">
+    <div>
+      <div class="eyebrow">Long-term care</div>
+      <h2>Run by people who have run nursing homes.</h2>
+      <p class="lede">Our leadership was built in skilled nursing. Our founder ran nursing homes for 15 years, and our revenue cycle lead built her career managing SNF business offices. We fix the business side of skilled nursing and post-acute organizations, then hand it back to your own team, run your way.</p>
+      <div class="oph-cred">
+        <div>15 years as a nursing home administrator, executive director and regional director of operations</div>
+        <div>Regional oversight of 10 skilled nursing facilities and a $72M budget</div>
+        <div>AHCA/NCAL National Quality Award (Bronze)</div>
+        <div>Former Vice President, Washington State Board of Nursing Home Administrators</div>
+      </div>
+      <a href="#contact" class="btn btn-solid" style="margin-top:30px">Talk With Us About Your Buildings</a>
+      <div class="oph-photo" style="margin-top:36px"><img loading="lazy" decoding="async" width="1400" height="875" src="serve-ltc-preview.jpg" alt="Smiling couple sharing a meal in a senior living dining room" style="object-position:50% 40%"></div>
+    </div>
+    <div class="oph-points">
+      <div class="oph-pt"><h3>Leaving a management company</h3><p>We assess every function, build a master plan, train your staff and put the right people in place before each handoff. You become independent and run it your way, not ours.</p></div>
+      <div class="oph-pt"><h3>Rebuilding the business office</h3><p>Monthly AR by payer, triple check and month-end routines, and training that grows business service reps into business office managers.</p></div>
+      <div class="oph-pt"><h3>Survey readiness</h3><p>Mock surveys led by former administrators, plan of correction support and QAPI, so readiness doesn't depend on a few people.</p></div>
+      <div class="oph-pt"><h3>Financial controls and labor cost</h3><p>Budgets built on census and PPD, purchasing controls, a fractional controller when you need one, and agency exit plans.</p></div>
+      <div class="oph-quote" style="margin-top:0">A SNF turned from loss to $2.5M profit in 18 months. A deficiency-free survey after a history of G-level citations. Agency eliminated in four buildings.</div>
+    </div>
+  </div>
+</section>
+
 <!-- CONSULT BAND -->
 <div class="band">
   <div class="wrap">
@@ -646,7 +678,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
         <div class="eyebrow">Who we serve</div>
         <h2>Who we serve.</h2>
       </div>
-      <p class="lede">Practice management for physician practices, plus turnaround and advisory work across healthcare.</p>
+      <p class="lede">Practice management for physician practices and long-term care, plus turnaround and advisory work across healthcare.</p>
     </div>
     <div class="serve-grid">
       <div class="serve">
@@ -663,7 +695,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
       </div>
       <div class="serve">
         <div class="photo"><img loading="lazy" decoding="async" width="1400" height="875" src="serve-ltc-preview.jpg" alt="Smiling couple sharing a meal in a senior living dining room" style="object-position:50% 40%"></div>
-        <div class="txt"><span class="serve-tag">Turnaround &amp; advisory</span><h3>Long-Term Care</h3><p>Where our leadership was built: decades of skilled nursing turnarounds, deficiency-free state surveys and culture recovery, including a national Baldrige quality award.</p></div>
+        <div class="txt"><h3>Long-Term Care</h3><p>Where our leadership was built: skilled nursing turnarounds, deficiency-free surveys and business office rebuilds, plus an AHCA/NCAL National Quality Award.</p></div>
       </div>
     </div>
     <p class="serve-more">Also experienced in urgent care, occupational medicine and value-based care organizations.</p>
@@ -685,7 +717,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
         <div class="ph"><img loading="lazy" decoding="async" width="800" height="1000" src="buffy-photo-about.jpg" alt="Buffy Howard, PhD"></div>
         <h3>Buffy Howard, PhD</h3>
         <div class="role">Founder &amp; CEO</div>
-        <p>Buffy has spent 25 years leading healthcare organizations through growth, crisis and change. She has served as CEO of a multi-specialty ophthalmology practice and surgery center, COO of a five-clinic radiation oncology practice, Regional Vice President of a multi-state urgent care and workers' compensation platform, and Vice President of Innovative Payer Models at an accountable care organization. Her career began in long-term care, where she spent fifteen years turning around struggling facilities and earned a national Baldrige quality award. She also owned and operated a licensed adult family home. Buffy holds a PhD in Leadership Studies and an MBA, teaches health care policy in St. Martin's University's MBA program, and served as a governor-appointed chapter governor of the Washington Health Care Association.</p>
+        <p>Buffy has spent 25 years leading healthcare organizations through growth, crisis and change. She has served as CEO of a multi-specialty ophthalmology practice and surgery center, COO of a five-clinic radiation oncology practice, Regional Vice President of a multi-state urgent care and workers' compensation platform, and Vice President of Innovative Payer Models at an accountable care organization. Her career began in long-term care, where she spent fifteen years turning around struggling facilities and led a facility to the AHCA/NCAL National Quality Award (Bronze). She also owned and operated a licensed adult family home. Buffy holds a PhD in Leadership Studies and an MBA, teaches health care policy in St. Martin's University's MBA program, and served as a governor-appointed chapter governor of the Washington Health Care Association.</p>
       </div>
       <div class="member">
         <div class="ph"><img loading="lazy" decoding="async" width="939" height="1400" src="monica-photo.jpg" alt="Monica Tek"></div>
@@ -711,7 +743,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
       <h2>We've done this before. Together.</h2>
       <p class="lede" style="margin-bottom:26px;font-size:16px">Our leaders have worked side by side across ophthalmology, urgent care and long-term care. These are examples from those roles. Every practice is different, so we set your targets together after the assessment.</p>
       <div class="stats">
-        <div class="stat"><div class="stat-num">$14M</div><div class="stat-label">EBITDA above target in one year, multi-state urgent care region</div></div>
+        <div class="stat"><div class="stat-num">$2.5M</div><div class="stat-label">Skilled nursing facility turned from loss to profit in 18 months</div></div>
         <div class="stat"><div class="stat-num">$2.1M</div><div class="stat-label">Payroll savings through workforce redesign</div></div>
         <div class="stat"><div class="stat-num">10%</div><div class="stat-label">Revenue growth at a multi-site ophthalmology practice</div></div>
         <div class="stat"><div class="stat-num">25%</div><div class="stat-label">Expense reduction through operational restructuring</div></div>
@@ -795,7 +827,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
       </div>
       <div>
         <h2>Company</h2>
-        <a href="#how-we-work">How We Work</a><a href="#ophthalmology">Ophthalmology &amp; Retina</a><a href="#team">Our Team</a><a href="advisory.html">Advisory</a><a href="our-name.html#story-top">Our Story</a><a href="#contact">Contact</a>
+        <a href="#how-we-work">How We Work</a><a href="#ophthalmology">Ophthalmology &amp; Retina</a><a href="#long-term-care">Long-Term Care</a><a href="#team">Our Team</a><a href="advisory.html">Advisory</a><a href="our-name.html#story-top">Our Story</a><a href="#contact">Contact</a>
       </div>
       <div>
         <h2>Contact</h2>
