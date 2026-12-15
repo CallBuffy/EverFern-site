@@ -57,3 +57,7 @@ privacy.html          Privacy policy
 *.jpg / *.png / *.svg Photos, logos, icons
 og-image.png          Image shown when the site is shared on social/text
 EverFern-Solutions-Capabilities.pdf  Downloadable one-pager
+
+CAPABILITIES PDF
+Source: _source/capabilities/cap.html. Edit it, then run: python3 mk.py (needs Playwright) from that folder and copy cap.pdf over EverFern-Solutions-Capabilities.pdf.
+Folders starting with _ are not published by GitHub Pages.

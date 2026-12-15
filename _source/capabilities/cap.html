@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>EverFern Solutions Capabilities Overview</title>
+<style>
+@font-face{font-family:'DM Sans';font-weight:400;src:url(fonts/dm-sans-latin-400-normal.woff2)}
+@font-face{font-family:'DM Sans';font-weight:500;src:url(fonts/dm-sans-latin-500-normal.woff2)}
+@font-face{font-family:'DM Sans';font-weight:600;src:url(fonts/dm-sans-latin-600-normal.woff2)}
+@font-face{font-family:'Source Serif 4';font-weight:600;src:url(fonts/source-serif-4-latin-600-normal.woff2)}
+@font-face{font-family:'Source Serif 4';font-weight:700;src:url(fonts/source-serif-4-latin-700-normal.woff2)}
+@font-face{font-family:'Source Serif 4';font-weight:600;font-style:italic;src:url(fonts/source-serif-4-latin-600-italic.woff2)}
+@page{size:letter;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--green:#2d6a4a;--gd:#1e4a35;--gold:#b8862b;--sand:#f4f0e7;--ink:#141414;--text:#2a2826;--mid:#5f5a55;--rule:#d9d3c4;--sage:#5aad82}
+html,body{width:816px;height:1056px}
+body{font-family:'DM Sans',sans-serif;color:var(--text);font-size:11.2px;line-height:1.45;-webkit-print-color-adjust:exact;print-color-adjust:exact;display:flex;flex-direction:column;overflow:hidden}
+.pad{padding-left:47px;padding-right:48px}
+.serif{font-family:'Source Serif 4',serif}
+header{flex:none;background:var(--gd);height:80px;display:flex;align-items:center;justify-content:space-between}
+header img{height:58px;margin-top:-4px}
+header .r{color:#e9eee9;text-align:right;font-size:11.4px;line-height:1.55}
+.hero{flex:none;background:var(--sand);padding-top:17px;padding-bottom:18px}
+.hero h1{font-family:'Source Serif 4',serif;font-weight:700;font-size:30px;color:var(--ink);letter-spacing:-.2px;line-height:1.15;margin-bottom:8px}
+.hero h1 em{font-weight:600;color:var(--green)}
+.hero p{font-size:12.2px;line-height:1.6;color:#3a3734}
+.eb{display:flex;align-items:center;gap:10px;font-size:9.4px;font-weight:600;letter-spacing:.27em;color:var(--green);text-transform:uppercase;margin-bottom:9px}
+.eb:before{content:'';width:22px;height:2px;background:var(--gold)}
+.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.tier{background:var(--gd);border-top:4px solid var(--gold);color:#e9eee9;padding:11px 13px 11px}
+.tier h3{font-family:'Source Serif 4',serif;font-weight:600;font-size:15.3px;color:#fff;margin-bottom:7px;white-space:nowrap}
+.tier p{font-size:10.9px;line-height:1.52}
+.two{display:grid;grid-template-columns:1.12fr 1fr;gap:24px}
+.svc p{margin-bottom:5px;font-size:10.9px;line-height:1.42}
+.svc b{font-family:'Source Serif 4',serif;font-weight:700;font-size:12.4px;color:var(--ink)}
+.svc .new b{color:var(--gd)}
+.why li{list-style:none;position:relative;padding-left:18px;margin-bottom:5px;font-size:11px;line-height:1.45}
+.why li:before{content:'';position:absolute;left:3px;top:3px;width:4px;height:7px;border:solid var(--sage);border-width:0 1.5px 1.5px 0;transform:rotate(45deg)}
+.callout{background:var(--sand);border-left:3px solid var(--gold);padding:12px 16px 13px;margin-top:12px}
+.callout h3{font-family:'Source Serif 4',serif;font-weight:700;font-size:14px;color:var(--ink);margin-bottom:5px}
+.callout p{font-size:10.9px;line-height:1.55;color:#3a3734}
+.leaders{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.ldr{display:flex;gap:10px;align-items:center}
+.ldr img{width:46px;height:46px;border-radius:50%;object-fit:cover;flex:none}
+.ldr h4{font-family:'Source Serif 4',serif;font-weight:700;font-size:13px;color:var(--ink);line-height:1.2}
+.ldr .t{color:var(--green);font-weight:600;font-size:10px;line-height:1.3}
+.ldr .d{color:var(--mid);font-size:9.6px;line-height:1.3}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.stat{border:1.5px solid var(--rule);padding:8px 12px 9px}
+.stat .n{font-family:'Source Serif 4',serif;font-weight:700;font-size:19px;color:var(--gd);line-height:1.2;margin-bottom:3px}
+.stat .l{font-size:10px;line-height:1.4}
+.fine{font-size:8.6px;color:var(--mid);margin-top:6px;margin-bottom:6px}
+footer{flex:none;margin-top:auto;background:var(--ink);color:#fff;height:99px;display:flex;align-items:center;justify-content:space-between}
+footer h2{font-family:'Source Serif 4',serif;font-weight:700;font-size:18.5px;margin-bottom:4px}
+footer a{color:var(--sage);font-size:11px;text-decoration:none}
+footer .r{text-align:right;font-size:11px;line-height:1.75}
+footer .r .ph{font-size:14px;font-weight:500}
+section.s{margin-top:14px}
+</style></head><body>
+<header class="pad"><img src="logo.png" alt="EverFern Solutions"><div class="r">Healthcare Practice Management &amp; Advisory<br>Capabilities Overview</div></header>
+<div class="hero pad">
+<h1>Run by people who have <em>run practices.</em></h1>
+<p>EverFern Solutions manages the business side of medicine for independent physician practices: revenue cycle, credentialing, payer contracting, finance, HR, provider recruitment and operations, plus leadership and strategic advisory. Led by a former practice CEO and COO, our team runs your practice the way an owner would.</p>
+</div>
+<div class="pad">
+<section class="s"><div class="eb">Three ways to partner</div>
+<div class="tiers">
+<div class="tier"><h3>Leadership &amp; Advisory</h3><p>Counsel from people who have run practices: full practice assessment, physician-owner advising, leadership development.</p></div>
+<div class="tier"><h3>Practice Operations Support</h3><p>We run the functions that drain your staff and margins, one at a time or bundled, with monthly reporting.</p></div>
+<div class="tier"><h3>Full Practice Management</h3><p>The business side of your practice, end to end, with one executive accountable for results.</p></div>
+</div></section>
+<section class="s two">
+<div class="svc"><div class="eb">Services</div>
+<p><b>Revenue Cycle Management.</b> Prior authorizations, claims, posting, AR follow-up, denials, fee schedule and payer matrix analysis.</p>
+<p><b>Credentialing &amp; Enrollment.</b> Commercial, Medicare and Medicaid enrollment, re-credentialing, CAQH, license tracking.</p>
+<p><b>Payer Contracting.</b> Benchmarking, renegotiation, value-based models, out-of-network strategy.</p>
+<p><b>Finance &amp; Accounting.</b> Bookkeeping, bill pay, month-end close, owner reporting, budgets and pro formas.</p>
+<p><b>Human Resources.</b> Staff recruiting and onboarding, policies, employment law compliance and retention.</p>
+<p><b>IT &amp; Systems.</b> With our partner Reliable Design: infrastructure, security, EHR transitions.</p>
+<p class="new"><b>Provider Recruitment &amp; Onboarding.</b> Permanent and temporary physician searches, screening, offer coordination, credentialing and <span style="white-space:nowrap">go-live</span> readiness.</p>
+<p><b>Leadership &amp; Strategy.</b> Practice assessment, physician-owner advising, leadership development, turnaround.</p>
+</div>
+<div><div class="eb">Why EverFern</div>
+<ul class="why">
+<li>Led by a former practice CEO and COO</li>
+<li>Deep ophthalmology, retina and surgery center experience</li>
+<li>Leadership development grounded in a PhD in Leadership Studies</li>
+<li>Team depth in finance, banking, billing and credentialing</li>
+<li>Providers recruited and ready to bill, not just hired</li>
+<li>Monthly owner reporting in plain language</li>
+<li>HIPAA compliant, with a BAA for every client</li>
+</ul>
+<div class="callout"><h3>Retina drug economics</h3><p>High-cost injectables are often a retina practice’s largest expense and largest revenue line. We manage both sides, from acquisition and inventory to authorizations and payment.</p></div>
+</div>
+</section>
+<section class="s"><div class="eb">Leadership</div>
+<div class="leaders">
+<div class="ldr"><img src="buffy.jpg" alt=""><div><h4>Buffy Howard, PhD</h4><div class="t">Founder &amp; CEO</div><div class="d">Former Practice CEO &amp; COO</div></div></div>
+<div class="ldr"><img src="monica.jpg" alt=""><div><h4>Monica Tek</h4><div class="t">Director of Operations &amp; Revenue Cycle</div><div class="d">Billing, Credentialing &amp; AR Recovery</div></div></div>
+<div class="ldr"><img src="tom.jpg" alt=""><div><h4>Tom Nelson</h4><div class="t">Director of Finance</div><div class="d">Healthcare Finance &amp; Commercial Lending</div></div></div>
+</div></section>
+<section class="s"><div class="eb">Leadership track record</div>
+<div class="stats">
+<div class="stat"><div class="n">17%</div><div class="l">Profit growth, multi-site ophthalmology practice</div></div>
+<div class="stat"><div class="n">$2.1M</div><div class="l">Payroll savings through workforce redesign</div></div>
+<div class="stat"><div class="n">10%</div><div class="l">Revenue growth, multi-site ophthalmology</div></div>
+<div class="stat"><div class="n">25+ yrs</div><div class="l">Healthcare executive leadership</div></div>
+</div>
+<p class="fine">Results achieved by EverFern leaders in prior roles, before EverFern Solutions. Organizations not named.</p>
+</section>
+</div>
+<footer class="pad"><div><h2>Find out what your practice is leaving on the table.</h2><a href="https://everfernsolutions.com/#contact">Schedule a conversation</a></div>
+<div class="r"><div class="ph">206-659-9790</div>hello@everfernsolutions.com<br>everfernsolutions.com</div></footer>
+</body></html>
